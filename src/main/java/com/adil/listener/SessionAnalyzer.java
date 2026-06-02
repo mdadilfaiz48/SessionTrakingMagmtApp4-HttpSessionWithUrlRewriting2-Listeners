@@ -10,6 +10,7 @@ import java.util.Date;
 public class SessionAnalyzer implements HttpSessionListener {
 	
 	private long start,end;
+	private int a = 100;
 	
 	public SessionAnalyzer() {
 		 System.out.println("SessionAnalyzer:0 param constructor");
